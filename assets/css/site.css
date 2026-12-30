@@ -283,7 +283,7 @@ main{overflow-x:clip}
 .pmark{width:150px;margin-right:-34px;position:relative;z-index:1;opacity:.6}
 .addr a{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:500;padding:11px 2px;border-bottom:1.5px solid #cfdfe0;overflow-wrap:anywhere}
 .addr a:hover{color:var(--teal);border-color:var(--teal)}.addr .ic{color:var(--teal)}
-.foot{font-size:14px;text-align:center;padding:0 0 30px}.foot small{display:block;font-size:13px;margin-top:4px}.foot small a{color:inherit;text-decoration:underline}
+.foot{font-size:14px;text-align:center;padding:0 0 30px}
 
 .motion .rise{opacity:0;transform:translateY(18px)}
 .motion .rise.in{opacity:1;transform:none;transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1)}
