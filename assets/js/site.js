@@ -51,7 +51,8 @@
     open.style.setProperty('--c', b.style.getPropertyValue('--c'));
     $('.cover', open).textContent = b.dataset.t;
     $('.inside h3', open).textContent = b.dataset.t;
-    $('.inside p', open).textContent = b.dataset.p;
+    $('.inside .by', open).textContent = 'by ' + b.dataset.a;
+    $('.inside .why', open).textContent = b.dataset.p;
     setTimeout(() => open.classList.add('on'), calm ? 0 : 350);
   }));
 
