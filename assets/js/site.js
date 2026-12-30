@@ -1,4 +1,4 @@
-// Menu, project filters, 2026 calendar, bookshelf and gentle reveals.
+// Menu, project filters, bookshelf and gentle reveals.
 {
   const root = document.documentElement;
   const $ = (s, el = document) => el.querySelector(s);
@@ -27,21 +27,6 @@
       li.classList.add('in');
     });
   }));
-
-  // Calendar: shows one month at a time
-  const months = $$('.months button'), leaves = $$('.leaf');
-  const showMonth = b => {
-    press(months, b);
-    leaves.forEach(l => {
-      l.hidden = l.dataset.m !== b.dataset.m;
-      l.classList.toggle('flip', !l.hidden);
-    });
-  };
-  months.forEach(b => b.addEventListener('click', () => showMonth(b)));
-  if (months.length) {
-    $('.months').hidden = false;
-    showMonth(months[2]);
-  }
 
   // Bookshelf: pull a book out and it opens
   const books = $$('.bk'), open = $('.open');
