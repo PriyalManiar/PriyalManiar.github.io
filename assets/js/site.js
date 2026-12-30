@@ -49,7 +49,8 @@
     press(books, b);
     open.classList.remove('on');
     open.style.setProperty('--c', b.style.getPropertyValue('--c'));
-    $('.cover', open).textContent = b.dataset.t;
+    open.style.setProperty('--p', b.style.getPropertyValue('--p'));
+    $('.cover', open).textContent = '';
     $('.inside h3', open).textContent = b.dataset.t;
     $('.inside .by', open).textContent = 'by ' + b.dataset.a;
     $('.inside .why', open).textContent = b.dataset.p;
